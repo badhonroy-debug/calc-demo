@@ -17,6 +17,13 @@ def test_divide():
     assert divide(10, 4) == 2.5
 
 
+def test_divide_by_zero_raises_value_error():
+    import pytest
+
+    with pytest.raises(ValueError, match="Cannot divide by zero"):
+        divide(5, 0)
+
+
 def test_percent_exact():
     assert percent(1, 4) == 25.0
     assert percent(1, 2) == 50.0

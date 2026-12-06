@@ -18,6 +18,8 @@ def divide(a: float, b: float) -> float:
 
     Raises ValueError when b is zero.
     """
+    if b == 0:
+        raise ValueError("Cannot divide by zero")
     return a / b
 
 
