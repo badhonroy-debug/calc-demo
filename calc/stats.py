@@ -6,6 +6,8 @@ def average(numbers: list[float]) -> float:
 
     Raises ValueError when the list is empty.
     """
+    if not numbers:
+        raise ValueError("average() of an empty list")
     return sum(numbers) / len(numbers)
 
 
