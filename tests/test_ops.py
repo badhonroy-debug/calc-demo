@@ -20,3 +20,9 @@ def test_divide():
 def test_percent_exact():
     assert percent(1, 4) == 25.0
     assert percent(1, 2) == 50.0
+
+
+def test_percent_rounds_not_truncates():
+    assert percent(2, 3) == 66.67
+    assert percent(1, 6) == 16.67
+    assert percent(1, 4) == 25.0

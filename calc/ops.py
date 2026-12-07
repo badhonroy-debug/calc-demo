@@ -26,5 +26,4 @@ def percent(part: float, whole: float, decimals: int = 2) -> float:
 
     Example: percent(1, 4) == 25.0
     """
-    factor = 10**decimals
-    return int(part / whole * 100 * factor) / factor
+    return round(part / whole * 100, decimals)
